@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"io.github.ggutim.parser","l":"NaturalDateParser"},{"p":"io.github.ggutim.parser","l":"NaturalDateParserBuilder"}];updateSearchResults();
